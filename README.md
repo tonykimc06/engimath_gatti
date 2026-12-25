@@ -14,6 +14,10 @@ Python · 세로형 영상
 
 [Instagram @engimath_gatti](https://www.instagram.com/engimath_gatti/)
 
+## 프로젝트 파일
+
+- [활동 자료](materials/)　[episodes](materials/episodes)
+
 ---
 
 [김지후 · 전체 프로젝트](https://github.com/tonykimc06)
